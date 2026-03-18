@@ -1,38 +1,63 @@
-# Hi there 👋, I'm Rudransh
+# Hi there, I'm Rudransh 👋
 
-Backend Developer focused on building scalable web applications using Django and Flask.
+Backend Developer with hands-on experience building production-ready REST APIs and scalable web applications.
 
 ---
 
 ## About Me
-- Passionate about backend engineering and APIs  
-- Interested in database design and system architecture  
-- Currently working on Django projects  
-- Currently learning Django REST Framework  
+
+- 🔧 Backend-focused developer with experience in **NestJS**, **Django**, and **Flask**
+- 🏥 Recently built **Schedula** — a medical scheduling backend at PearlThoughts using NestJS, TypeScript, TypeORM & PostgreSQL
+- 🛠️ Passionate about database design, system architecture, and clean API design
+- 🚀 All my major projects are deployed and live
 
 ---
 
 ## Tech Stack
-- Languages: Python, C  
-- Frameworks: Django, Flask  
-- Databases: PostgreSQL  
-- Tools: Git, GitHub  
+
+**Backend:** NestJS, TypeScript, Django, Django REST Framework, Flask  
+**Databases:** PostgreSQL, TypeORM, relational schema design  
+**Languages:** Python, TypeScript, JavaScript, C  
+**Tools:** Git, GitHub, Docker, Postman, JWT, Pytest  
 
 ---
 
 ## Featured Projects
 
-Satva Library  
-Flask-based library management system with booking & membership features.
+### 🏥 Schedula — Medical Scheduling Backend
+> NestJS · TypeScript · TypeORM · PostgreSQL
 
-Sheoharnama Bazar  
-Django e-commerce platform with authentication, cart, and order management.
+Backend system for a medical scheduling application built during my internship at PearlThoughts.
+- Doctor & patient profile management APIs
+- Availability scheduling module with **WAVE** and **STREAM** scheduling types
+- Automated time slot generation system
+- PRs reviewed by senior engineers · Documented in Postman
 
-Vending Machine  
-C-programmed vending machine simulation with UI and payment logic.
+---
+
+### 🛒 Sheoharnama Bazar — E-Commerce Platform
+> Django · DRF · JWT · PostgreSQL · Docker · Pytest
+
+[github.com/rudranshmishra19/sheoharanama-bazar](https://github.com/rudranshmishra19/sheoharanama-bazar) · **Live on Render**
+
+- 5 RESTful API modules with full CRUD, JWT auth, cart-to-order workflow
+- Containerized with Docker · Unit tested with Pytest
+- Full-stack frontend with Django templates
+
+---
+
+### 📚 Satva Library — Seat Reservation System
+> Flask · PostgreSQL · Razorpay
+
+[github.com/rudranshmishra19/Satva-Library](https://github.com/rudranshmishra19/Satva-Library) · **Live on Render**
+
+- Full-stack booking system with admin dashboard and real-time seat availability
+- Normalized PostgreSQL schema · Razorpay payment gateway integration
 
 ---
 
 ## Connect with Me
-GitHub: https://github.com/rudranshmishra19  
-Email: rudranshmishra456@gmail.com
+
+📧 rudranshmishra456@gmail.com  
+💼 [LinkedIn](https://linkedin.com/in/rudransh-mishra-8b39a3265)  
+🐙 [GitHub](https://github.com/rudranshmishra19)
